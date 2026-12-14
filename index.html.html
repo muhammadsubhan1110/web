@@ -1,0 +1,3056 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tongkonan Homestay Labuan Bajo — Kamar Privat Nyaman & Strategis</title>
+  <meta name="description" content="Tongkonan Homestay Labuan Bajo di Golo Koe menawarkan kamar privat ber-AC yang bersih, tenang, dan ramah di kantong, dekat Bandara Komodo dan pusat kuliner." />
+  <meta name="keywords" content="Tongkonan Homestay Labuan Bajo, penginapan Labuan Bajo, homestay Golo Koe, kamar privat Labuan Bajo, hotel dekat Bandara Komodo" />
+  <meta name="author" content="Tongkonan Homestay Labuan Bajo" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tongkonan Homestay Labuan Bajo — Kamar Privat Nyaman & Strategis" />
+  <meta property="og:description" content="Penginapan hangat dan bersih dengan 100% kamar privat ber-AC di Golo Koe, Labuan Bajo. Dekat Bandara Komodo, parkir luas, dan antar-jemput tersedia." />
+  <!-- Ganti URL og:image dengan foto utama asli Tongkonan Homestay -->
+  <meta property="og:image" content="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:url" content="https://tongkonanhomestaybajo.com" />
+
+  <!-- Google Fonts: Playfair Display (Heading) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org Structured Data (Hotel / LodgingBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Tongkonan Homestay Labuan Bajo",
+    "description": "Penyedia layanan penginapan bergaya homestay dengan 100% kamar privat ber-AC yang bersih, aman, dan tenang di kawasan Golo Koe, Labuan Bajo.",
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+628111189000",
+    "priceRange": "Rp 280.000 - Rp 480.000",
+    "checkinTime": "14:00",
+    "checkoutTime": "12:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Golokoe",
+      "addressLocality": "Labuan Bajo, Kec. Komodo",
+      "addressRegion": "Nusa Tenggara Timur",
+      "postalCode": "86763",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -8.4865,
+      "longitude": 119.8878
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Kamar Privat Ber-AC", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "WiFi Gratis", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Area Parkir Luas", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Antar-Jemput Bandara", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Sewa Sepeda Motor", "value": true }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & CSS VARIABLES
+       Palet: Putih Gading (#FAF8F5), Hijau Tua Tropis (#1B3B2B), Aksen Emas (#C59B4E)
+       ========================================================================== */
+    :root {
+      --color-bg-ivory: #FAF8F5;
+      --color-bg-white: #FFFFFF;
+      --color-bg-sand: #F2EDE4;
+      --color-primary: #1B3B2B;       /* Hijau Tua Tropis */
+      --color-primary-hover: #132A1E;
+      --color-accent: #C59B4E;        /* Emas Hangat */
+      --color-accent-light: #DFC388;
+      --color-text-dark: #1F2421;
+      --color-text-muted: #5A655E;
+      --color-border: #E5DFD5;
+      --color-whatsapp: #25D366;
+      --color-whatsapp-hover: #1EBE5D;
+
+      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-soft: 0 10px 30px rgba(27, 59, 43, 0.06);
+      --shadow-hover: 0 18px 40px rgba(27, 59, 43, 0.12);
+      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--color-bg-ivory);
+      color: var(--color-text-dark);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    /* Focus style untuk aksesibilitas navigasi keyboard */
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 3px solid var(--color-accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-sand {
+      background-color: var(--color-bg-sand);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 52px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--color-accent);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+      font-weight: 600;
+      color: var(--color-primary);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--color-text-muted);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      min-height: 46px;
+    }
+
+    .btn-primary {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(27, 59, 43, 0.2);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-primary-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-accent {
+      background-color: var(--color-accent);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(197, 155, 78, 0.3);
+    }
+
+    .btn-accent:hover {
+      background-color: #B4893D;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-light {
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      color: #FFFFFF;
+      background-color: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(4px);
+    }
+
+    .btn-outline-light:hover {
+      background-color: #FFFFFF;
+      color: var(--color-primary);
+    }
+
+    .btn-outline-primary {
+      border: 1.5px solid var(--color-primary);
+      color: var(--color-primary);
+      background: transparent;
+    }
+
+    .btn-outline-primary:hover {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+    }
+
+    /* Animasi Fade-In saat scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       3. NAVBAR STICKY
+       ========================================================================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: var(--transition);
+      background-color: rgba(27, 59, 43, 0.25);
+      backdrop-filter: blur(8px);
+    }
+
+    .navbar.scrolled {
+      background-color: rgba(250, 248, 245, 0.96);
+      padding: 12px 0;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #FFFFFF;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled .brand {
+      color: var(--color-primary);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--color-accent);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+
+    .nav-menu {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: #FFFFFF;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .navbar.scrolled .nav-link {
+      color: var(--color-text-dark);
+    }
+
+    .nav-link:hover {
+      color: var(--color-accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Switcher Bahasa (Struktur siap untuk ID / EN) */
+    .lang-toggle {
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled .lang-toggle {
+      border-color: var(--color-border);
+      color: var(--color-primary);
+    }
+
+    .lang-toggle:hover {
+      border-color: var(--color-accent);
+      color: var(--color-accent);
+    }
+
+    .nav-cta-desktop {
+      display: none;
+    }
+
+    .hamburger {
+      width: 44px;
+      height: 44px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      color: #FFFFFF;
+      border-radius: 10px;
+    }
+
+    .navbar.scrolled .hamburger {
+      color: var(--color-primary);
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: currentColor;
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* Mobile Drawer Menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 70px;
+      left: 16px;
+      right: 16px;
+      background-color: var(--color-bg-white);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+      border: 1px solid var(--color-border);
+      z-index: 999;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      font-weight: 500;
+      font-size: 1rem;
+      color: var(--color-text-dark);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .mobile-menu a:last-of-type {
+      border-bottom: none;
+    }
+
+    @media (min-width: 960px) {
+      .nav-menu {
+        display: flex;
+      }
+      .nav-cta-desktop {
+        display: inline-flex;
+      }
+      .hamburger {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      padding: 130px 0 110px;
+      color: #FFFFFF;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(19, 42, 30, 0.72) 0%,
+        rgba(27, 59, 43, 0.58) 50%,
+        rgba(19, 42, 30, 0.85) 100%
+      );
+      z-index: -1;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(6px);
+      padding: 7px 16px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      margin-bottom: 22px;
+      color: var(--color-accent-light);
+    }
+
+    .hero-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 5vw, 3.7rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 600px;
+      margin-bottom: 34px;
+      font-weight: 300;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* ==========================================================================
+       5. FORM CEK KETERSEDIAAN (MENEMPEL DI BAWAH HERO)
+       ========================================================================== */
+    .booking-bar-wrapper {
+      margin-top: -54px;
+      position: relative;
+      z-index: 20;
+    }
+
+    .booking-bar {
+      background-color: var(--color-bg-white);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-hover);
+      border: 1px solid var(--color-border);
+    }
+
+    .booking-form {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: end;
+    }
+
+    @media (min-width: 768px) {
+      .booking-form {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .booking-form {
+        grid-template-columns: 1.1fr 1.1fr 1fr 1.1fr;
+      }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .form-control {
+      width: 100%;
+      height: 48px;
+      padding: 0 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--color-border);
+      background-color: var(--color-bg-ivory);
+      color: var(--color-text-dark);
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      border-color: var(--color-primary);
+      background-color: #FFFFFF;
+    }
+
+    .form-error {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background-color: #FEF2F2;
+      color: #B91C1C;
+      font-size: 0.86rem;
+      border: 1px solid #FECACA;
+    }
+
+    .form-error.active {
+      display: block;
+    }
+
+    /* ==========================================================================
+       6. TENTANG HOTEL & HIGHLIGHT ANGKA
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: 1fr 1.05fr;
+        gap: 60px;
+      }
+    }
+
+    .about-image-wrap {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .about-image-wrap img {
+      width: 100%;
+      height: 430px;
+      object-fit: cover;
+    }
+
+    .about-badge-card {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(6px);
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .about-badge-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--color-primary);
+      color: var(--color-accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .about-content p {
+      color: var(--color-text-muted);
+      margin-bottom: 18px;
+      font-size: 1.02rem;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    @media (min-width: 600px) {
+      .highlights-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .highlight-item {
+      background-color: var(--color-bg-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 18px 14px;
+      text-align: center;
+    }
+
+    .highlight-number {
+      font-family: var(--font-heading);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .highlight-label {
+      font-size: 0.8rem;
+      color: var(--color-text-muted);
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       7. TIPE KAMAR
+       ========================================================================== */
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    @media (min-width: 768px) {
+      .rooms-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .room-card {
+      background-color: var(--color-bg-white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+    }
+
+    .room-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .room-img-box {
+      position: relative;
+      height: 230px;
+      overflow: hidden;
+    }
+
+    .room-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .room-card:hover .room-img-box img {
+      transform: scale(1.05);
+    }
+
+    .room-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 50px;
+    }
+
+    .room-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .room-title {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      color: var(--color-primary);
+      margin-bottom: 8px;
+    }
+
+    .room-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .room-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .room-amenities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .amenity-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      background-color: var(--color-bg-ivory);
+      color: var(--color-text-dark);
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--color-border);
+    }
+
+    .room-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .room-price-label {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+    }
+
+    .room-price {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--color-primary);
+    }
+
+    /* ==========================================================================
+       8. FASILITAS
+       ========================================================================== */
+    .facilities-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 600px) {
+      .facilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .facilities-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .facility-card {
+      background-color: var(--color-bg-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: var(--transition);
+    }
+
+    .facility-card:hover {
+      border-color: var(--color-accent);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .facility-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: rgba(27, 59, 43, 0.08);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .facility-title {
+      font-weight: 600;
+      font-size: 1.02rem;
+      color: var(--color-primary);
+      margin-bottom: 4px;
+    }
+
+    .facility-desc {
+      font-size: 0.88rem;
+      color: var(--color-text-muted);
+    }
+
+    /* ==========================================================================
+       9. GALERI FOTO (MASONRY + LIGHTBOX)
+       ========================================================================== */
+    .masonry-grid {
+      columns: 1;
+      column-gap: 18px;
+    }
+
+    @media (min-width: 600px) {
+      .masonry-grid {
+        columns: 2;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .masonry-grid {
+        columns: 3;
+      }
+    }
+
+    .gallery-item {
+      break-inside: avoid;
+      margin-bottom: 18px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(19, 42, 30, 0.75), transparent 55%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .gallery-item:hover .gallery-caption {
+      opacity: 1;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 23, 19, 0.92);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: 920px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .lightbox-img {
+      max-height: 78vh;
+      margin: 0 auto;
+      border-radius: var(--radius-md);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .lightbox-text {
+      color: #FFFFFF;
+      margin-top: 14px;
+      font-size: 0.95rem;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -44px;
+      right: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.15);
+      color: #FFFFFF;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ==========================================================================
+       10. TESTIMONI TAMU
+       ========================================================================== */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .review-card {
+      background-color: var(--color-bg-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stars {
+      color: var(--color-accent);
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--color-text-dark);
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .reviewer-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    .reviewer-name {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--color-primary);
+    }
+
+    .reviewer-origin {
+      font-size: 0.8rem;
+      color: var(--color-text-muted);
+    }
+
+    /* ==========================================================================
+       11. LOKASI & GOOGLE MAPS
+       ========================================================================== */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 900px) {
+      .location-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    .map-frame {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      min-height: 360px;
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    .location-card {
+      background-color: var(--color-bg-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .address-box {
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .address-box h3 {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      color: var(--color-primary);
+      margin-bottom: 8px;
+    }
+
+    .address-box p {
+      font-size: 0.93rem;
+      color: var(--color-text-muted);
+    }
+
+    .distance-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .distance-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      padding: 10px 14px;
+      background-color: var(--color-bg-ivory);
+      border-radius: var(--radius-sm);
+    }
+
+    .distance-badge {
+      font-weight: 600;
+      color: var(--color-primary);
+      background-color: rgba(197, 155, 78, 0.2);
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+    }
+
+    /* ==========================================================================
+       12. KEBIJAKAN & FAQ (ACCORDION)
+       ========================================================================== */
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background-color: var(--color-bg-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--color-primary);
+      transition: var(--transition);
+    }
+
+    .faq-question:hover {
+      background-color: rgba(242, 237, 228, 0.45);
+    }
+
+    .faq-icon {
+      font-size: 1.3rem;
+      color: var(--color-accent);
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+
+    .faq-answer-inner {
+      padding: 0 24px 20px;
+      font-size: 0.94rem;
+      color: var(--color-text-muted);
+      border-top: 1px solid var(--color-border);
+      padding-top: 14px;
+    }
+
+    /* ==========================================================================
+       13. KONTAK & CTA AKHIR
+       ========================================================================== */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--color-primary) 0%, #12281D 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 48px 28px;
+      box-shadow: var(--shadow-hover);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .cta-banner {
+        grid-template-columns: 1.15fr 0.85fr;
+        padding: 56px 52px;
+      }
+    }
+
+    .cta-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      margin-bottom: 14px;
+      line-height: 1.25;
+    }
+
+    .cta-desc {
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 26px;
+      font-size: 1rem;
+    }
+
+    .contact-details-card {
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 0.92rem;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .contact-row strong {
+      display: block;
+      color: var(--color-accent-light);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .social-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      background-color: rgba(255, 255, 255, 0.12);
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .social-btn:hover {
+      background-color: var(--color-accent);
+      color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       14. FOOTER
+       ========================================================================== */
+    .footer {
+      background-color: #132A1E;
+      color: rgba(255, 255, 255, 0.8);
+      padding: 56px 0 28px;
+      font-size: 0.9rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .footer-heading {
+      color: #FFFFFF;
+      font-weight: 600;
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a:hover {
+      color: var(--color-accent-light);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* ==========================================================================
+       15. FLOATING WHATSAPP BUTTON
+       ========================================================================== */
+    .wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 950;
+      background-color: var(--color-whatsapp);
+      color: #FFFFFF;
+      padding: 13px 20px;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.38);
+      transition: var(--transition);
+    }
+
+    .wa-float:hover {
+      background-color: var(--color-whatsapp-hover);
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 480px) {
+      .wa-float span {
+        display: none;
+      }
+      .wa-float {
+        padding: 14px;
+        border-radius: 50%;
+      }
+    }
+
+    /* ==========================================================================
+       16. ADMIN LOGIN MODAL & DASHBOARD PANEL
+       ========================================================================== */
+    .admin-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(19, 42, 30, 0.85);
+      backdrop-filter: blur(6px);
+      z-index: 3000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .admin-modal-overlay.open {
+      display: flex;
+    }
+
+    .admin-login-box {
+      background-color: var(--color-bg-white);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--color-border);
+      position: relative;
+    }
+
+    .admin-close-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: var(--color-bg-ivory);
+      color: var(--color-text-dark);
+      font-size: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .admin-close-btn:hover {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+    }
+
+    .admin-dashboard-box {
+      background-color: var(--color-bg-ivory);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 960px;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 65px rgba(0, 0, 0, 0.4);
+      border: 1px solid var(--color-border);
+      overflow: hidden;
+    }
+
+    .admin-header {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      padding: 20px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .admin-body {
+      padding: 28px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .admin-card {
+      background-color: var(--color-bg-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .admin-card h3 {
+      font-family: var(--font-heading);
+      color: var(--color-primary);
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .admin-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .admin-grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .admin-room-item {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      background-color: var(--color-bg-ivory);
+      margin-bottom: 14px;
+    }
+
+    .admin-toast {
+      display: none;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .admin-toast.success {
+      display: block;
+      background-color: #ECFDF5;
+      color: #065F46;
+      border: 1px solid #A7F3D0;
+    }
+
+    .admin-toast.error {
+      display: block;
+      background-color: #FEF2F2;
+      color: #991B1B;
+      border: 1px solid #FECACA;
+    }
+
+    .admin-footer-bar {
+      padding: 16px 28px;
+      background-color: var(--color-bg-white);
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. NAVBAR STICKY
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Tongkonan Homestay Labuan Bajo">
+        <div class="brand-icon" aria-hidden="true">
+          <!-- Ikon Rumah / Tongkonan Sederhana -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Tongkonan Homestay</span>
+          <span class="brand-sub">Labuan Bajo</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-menu">
+          <li><a href="#kamar" class="nav-link" data-i18n="nav_rooms">Kamar</a></li>
+          <li><a href="#fasilitas" class="nav-link" data-i18n="nav_facilities">Fasilitas</a></li>
+          <li><a href="#galeri" class="nav-link" data-i18n="nav_gallery">Galeri</a></li>
+          <li><a href="#lokasi" class="nav-link" data-i18n="nav_location">Lokasi</a></li>
+          <li><a href="#kontak" class="nav-link" data-i18n="nav_contact">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Ganti Bahasa Indonesia atau Inggris">ID / EN</button>
+        <a href="#cek-ketersediaan" class="btn btn-accent nav-cta-desktop" data-i18n="nav_book">Pesan Sekarang</a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Menu Mobile">
+    <a href="#kamar" class="mobile-link" data-i18n="nav_rooms">Kamar</a>
+    <a href="#fasilitas" class="mobile-link" data-i18n="nav_facilities">Fasilitas</a>
+    <a href="#galeri" class="mobile-link" data-i18n="nav_gallery">Galeri</a>
+    <a href="#lokasi" class="mobile-link" data-i18n="nav_location">Lokasi</a>
+    <a href="#kontak" class="mobile-link" data-i18n="nav_contact">Kontak</a>
+    <a href="#cek-ketersediaan" class="btn btn-primary" style="text-align:center; margin-top:6px;" data-i18n="nav_book">Pesan Sekarang</a>
+  </div>
+
+  <!-- ========================================================================
+       2. HERO SECTION LAYAR PENUH
+       ======================================================================== -->
+  <section class="hero" id="beranda">
+    <!-- GANTI DENGAN FOTO ASLI: Foto eksterior atau kamar terbaik Tongkonan Homestay -->
+    <img
+      id="heroBgImg"
+      src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80"
+      alt="Suasana kamar nyaman Tongkonan Homestay Labuan Bajo (ganti dengan foto asli)"
+      class="hero-bg"
+    />
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span data-i18n="hero_badge">Golo Koe, Labuan Bajo — Nusa Tenggara Timur</span>
+        </div>
+        <h1 class="hero-title" data-i18n="hero_title">Istirahat Hangat & Nyaman di Gerbang Komodo</h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          Nikmati ketenangan 100% kamar privat ber-AC yang bersih dan ramah di kantong, hanya beberapa menit dari Bandara Internasional Komodo dan pusat kuliner Labuan Bajo.
+        </p>
+        <div class="hero-buttons">
+          <a href="#cek-ketersediaan" class="btn btn-accent" data-i18n="hero_cta_book">Pesan Sekarang</a>
+          <a href="#kamar" class="btn btn-outline-light" data-i18n="hero_cta_rooms">Lihat Kamar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. FORM CEK KETERSEDIAAN (MENEMPEL DI BAWAH HERO)
+       ======================================================================== -->
+  <section class="booking-bar-wrapper" id="cek-ketersediaan" aria-label="Formulir Cek Ketersediaan Kamar">
+    <div class="container">
+      <div class="booking-bar">
+        <form class="booking-form" id="availabilityForm" novalidate>
+          <div class="form-group">
+            <label for="checkin" class="form-label" data-i18n="form_checkin">Tanggal Check-in</label>
+            <input type="date" id="checkin" name="checkin" class="form-control" required />
+          </div>
+
+          <div class="form-group">
+            <label for="checkout" class="form-label" data-i18n="form_checkout">Tanggal Check-out</label>
+            <input type="date" id="checkout" name="checkout" class="form-control" required />
+          </div>
+
+          <div class="form-group">
+            <label for="guests" class="form-label" data-i18n="form_guests">Jumlah Tamu</label>
+            <select id="guests" name="guests" class="form-control">
+              <option value="1 Tamu (Solo Traveler)">1 Tamu (Solo Traveler)</option>
+              <option value="2 Tamu (Pasangan / Twin)" selected>2 Tamu (Pasangan / Twin)</option>
+              <option value="3 Tamu">3 Tamu</option>
+              <option value="4 Tamu (Keluarga / Rombongan)">4 Tamu (Keluarga / Rombongan)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <button type="submit" class="btn btn-primary" style="width: 100%; height: 48px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span data-i18n="form_submit">Cek Ketersediaan</span>
+            </button>
+          </div>
+        </form>
+        <div class="form-error" id="formError" role="alert"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. TENTANG HOTEL & HIGHLIGHT ANGKA
+       ======================================================================== -->
+  <section class="section" id="tentang">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-image-wrap">
+          <!-- GANTI DENGAN FOTO ASLI: Foto bangunan depan / halaman parkir / teras homestay -->
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
+            alt="Area penginapan Tongkonan Homestay Labuan Bajo yang asri dan tenang (ganti dengan foto asli)"
+            loading="lazy"
+          />
+          <div class="about-badge-card">
+            <div class="about-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <div>
+              <strong style="display:block; color:var(--color-primary); font-size:0.95rem;">100% Kamar Privat</strong>
+              <span style="font-size:0.82rem; color:var(--color-text-muted);">Bukan asrama/bunk bed — privasi terjaga</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow" data-i18n="about_eyebrow">Tentang Kami</span>
+          <h2 class="section-title" data-i18n="about_title">Kenyamanan Rumah Sendiri di Tengah Suasana Tenang Golo Koe</h2>
+          <p data-i18n="about_p1">
+            <strong>Tongkonan Homestay Labuan Bajo</strong> hadir bagi para pelancong yang menginginkan tempat beristirahat yang bersih, aman, dan jauh dari kebisingan jalan utama. Terletak di kawasan Golo Koe yang asri, kami menghadirkan kehangatan pelayanan khas keluarga untuk mendampingi perjalanan Anda menjelajahi Taman Nasional Komodo.
+          </p>
+          <p data-i18n="about_p2">
+            Seluruh kamar kami dirancang sebagai kamar privat ber-AC dengan kamar mandi dalam yang terawat—ideal untuk <em>solo traveler</em>, pasangan, maupun keluarga kecil. Kami juga membantu kebutuhan mobilitas Anda mulai dari antar-jemput bandara hingga penyewaan sepeda motor.
+          </p>
+
+          <!-- 4 Highlight Angka -->
+          <div class="highlights-grid">
+            <div class="highlight-item">
+              <div class="highlight-number">100%</div>
+              <div class="highlight-label">Kamar Privat AC</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-number">± 7 Mnt</div>
+              <div class="highlight-label">Ke Bandara Komodo</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-number">4.8 ★</div>
+              <div class="highlight-label">Rating Ulasan Tamu</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-number">Gratis</div>
+              <div class="highlight-label">Area Parkir Luas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. TIPE KAMAR
+       ======================================================================== -->
+  <section class="section section-sand" id="kamar">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="rooms_eyebrow">Pilihan Akomodasi</span>
+        <h2 class="section-title" data-i18n="rooms_title">Kamar Privat yang Bersih & Menenangkan</h2>
+        <p class="section-subtitle" data-i18n="rooms_subtitle">
+          Setiap kamar dilengkapi pendingin ruangan (AC), kamar mandi pribadi, dan tempat tidur nyaman untuk memulihkan energi setelah seharian berwisata.
+      <div class="rooms-grid" id="roomsGrid">
+        <!-- Kamar 1: Standard Private Queen -->
+        <article class="room-card reveal" data-room-index="0">
+          <div class="room-img-box">
+            <span class="room-tag" id="roomTag0">Favorit Solo & Pasangan</span>
+            <!-- GANTI DENGAN FOTO ASLI: Foto Kamar Standard Queen -->
+            <img
+              id="roomImg0"
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80"
+              alt="Kamar Standard Private Queen di Tongkonan Homestay Labuan Bajo (ganti dengan foto asli)"
+              loading="lazy"
+            />
+          </div>
+          <div class="room-body">
+            <h3 class="room-title" id="roomName0">Standard Private Queen</h3>
+            <div class="room-meta">
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect></svg>
+                <span id="roomSize0">16 m²</span>
+              </span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                <span id="roomCap0">Maks. 2 Tamu</span>
+              </span>
+            </div>
+            <div class="room-amenities">
+              <span class="amenity-pill">❄️ Full AC</span>
+              <span class="amenity-pill">🚿 Kamar Mandi Dalam</span>
+              <span class="amenity-pill">📶 WiFi Gratis</span>
+              <span class="amenity-pill">🛏️ 1 Queen Bed</span>
+            </div>
+            <div class="room-footer">
+              <div>
+                <span class="room-price-label">Mulai dari</span>
+                <!-- GANTI HARGA SESUAI TARIF RESMI -->
+                <span class="room-price"><span id="roomPrice0">Rp 280.000</span><small style="font-weight:400; font-size:0.78rem;">/malam</small></span>
+              </div>
+              <button type="button" class="btn btn-primary book-room-btn" id="roomBtn0" data-room="Standard Private Queen (mulai Rp 280.000/malam)">
+                Pesan
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kamar 2: Deluxe Private Twin -->
+        <article class="room-card reveal" data-room-index="1">
+          <div class="room-img-box">
+            <span class="room-tag" id="roomTag1">Cocok untuk Sahabat</span>
+            <!-- GANTI DENGAN FOTO ASLI: Foto Kamar Deluxe Twin -->
+            <img
+              id="roomImg1"
+              src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=80"
+              alt="Kamar Deluxe Private Twin di Tongkonan Homestay Labuan Bajo (ganti dengan foto asli)"
+              loading="lazy"
+            />
+          </div>
+          <div class="room-body">
+            <h3 class="room-title" id="roomName1">Deluxe Private Twin</h3>
+            <div class="room-meta">
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect></svg>
+                <span id="roomSize1">18 m²</span>
+              </span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                <span id="roomCap1">Maks. 2 Tamu</span>
+              </span>
+            </div>
+            <div class="room-amenities">
+              <span class="amenity-pill">❄️ Full AC</span>
+              <span class="amenity-pill">🚿 Kamar Mandi Dalam</span>
+              <span class="amenity-pill">📶 WiFi Gratis</span>
+              <span class="amenity-pill">🛏️ 2 Single Bed</span>
+            </div>
+            <div class="room-footer">
+              <div>
+                <span class="room-price-label">Mulai dari</span>
+                <!-- GANTI HARGA SESUAI TARIF RESMI -->
+                <span class="room-price"><span id="roomPrice1">Rp 320.000</span><small style="font-weight:400; font-size:0.78rem;">/malam</small></span>
+              </div>
+              <button type="button" class="btn btn-primary book-room-btn" id="roomBtn1" data-room="Deluxe Private Twin (mulai Rp 320.000/malam)">
+                Pesan
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kamar 3: Family Private Suite -->
+        <article class="room-card reveal" data-room-index="2">
+          <div class="room-img-box">
+            <span class="room-tag" id="roomTag2">Pilihan Keluarga</span>
+            <!-- GANTI DENGAN FOTO ASLI: Foto Kamar Family Room -->
+            <img
+              id="roomImg2"
+              src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80"
+              alt="Kamar Family Private Room di Tongkonan Homestay Labuan Bajo (ganti dengan foto asli)"
+              loading="lazy"
+            />
+          </div>
+          <div class="room-body">
+            <h3 class="room-title" id="roomName2">Family Private Room</h3>
+            <div class="room-meta">
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect></svg>
+                <span id="roomSize2">24 m²</span>
+              </span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                <span id="roomCap2">3–4 Tamu</span>
+              </span>
+            </div>
+            <div class="room-amenities">
+              <span class="amenity-pill">❄️ Full AC</span>
+              <span class="amenity-pill">🚿 Kamar Mandi Luas</span>
+              <span class="amenity-pill">📶 WiFi Gratis</span>
+              <span class="amenity-pill">🛏️ 1 Queen + 1 Single</span>
+            </div>
+            <div class="room-footer">
+              <div>
+                <span class="room-price-label">Mulai dari</span>
+                <!-- GANTI HARGA SESUAI TARIF RESMI -->
+                <span class="room-price"><span id="roomPrice2">Rp 450.000</span><small style="font-weight:400; font-size:0.78rem;">/malam</small></span>
+              </div>
+              <button type="button" class="btn btn-primary book-room-btn" id="roomBtn2" data-room="Family Private Room (mulai Rp 450.000/malam)">
+                Pesan
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. FASILITAS UTAMA
+       ======================================================================== -->
+  <section class="section" id="fasilitas">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="fac_eyebrow">Fasilitas & Layanan</span>
+        <h2 class="section-title" data-i18n="fac_title">Kemudahan untuk Setiap Langkah Perjalanan Anda</h2>
+        <p class="section-subtitle" data-i18n="fac_subtitle">
+          Kami menyiapkan fasilitas esensial dan bantuan mobilitas agar liburan Anda di Labuan Bajo berjalan lancar.
+        </p>
+      </div>
+
+      <div class="facilities-grid">
+        <div class="facility-card reveal">
+          <div class="facility-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+          </div>
+          <div>
+            <h3 class="facility-title">WiFi Gratis</h3>
+            <p class="facility-desc">Koneksi internet nirkabel stabil di area kamar dan ruang bersantai.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal">
+          <div class="facility-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <div>
+            <h3 class="facility-title">Full AC & Kamar Mandi Privat</h3>
+            <p class="facility-desc">Seluruh kamar berpendingin udara dengan kamar mandi dalam bersih.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal">
+          <div class="facility-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M9 17V7h4a3 3 0 0 1 0 6H9"></path></svg>
+          </div>
+          <div>
+            <h3 class="facility-title">Area Parkir Luas</h3>
+            <p class="facility-desc">Lahan parkir aman dan lega untuk sepeda motor maupun mobil sewaan.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal">
+          <div class="facility-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.2-1.1.6L3 8l6 4-4 4-3-1-1 1 4 2 2 4 1-1-1-3 4-4 4 6 1.2-.7c.4-.2.7-.6.6-1.1z"></path></svg>
+          </div>
+          <div>
+            <h3 class="facility-title">Antar-Jemput Bandara</h3>
+            <p class="facility-desc">Layanan penjemputan dan pengantaran ke Bandara Komodo sesuai jadwal.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal">
+          <div class="facility-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5.5" cy="17.5" r="3.5"></circle><circle cx="18.5" cy="17.5" r="3.5"></circle><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"></path></svg>
+          </div>
+          <div>
+            <h3 class="facility-title">Penyewaan Sepeda Motor</h3>
+            <p class="facility-desc">Unit motor terawat siap disewa untuk berkeliling Labuan Bajo dengan bebas.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal">
+          <div class="facility-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <div>
+            <h3 class="facility-title">Bantuan Info Wisata</h3>
+            <p class="facility-desc">Rekomendasi kuliner lokal, rumah sakit terdekat, dan jadwal trip Komodo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. GALERI FOTO (MASONRY + LIGHTBOX)
+       ======================================================================== -->
+  <section class="section section-sand" id="galeri">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="gal_eyebrow">Galeri Properti</span>
+        <h2 class="section-title" data-i18n="gal_title">Sekilas Suasana di Tongkonan Homestay</h2>
+        <p class="section-subtitle" data-i18n="gal_subtitle">
+          Klik pada foto untuk melihat tampilan penuh sudut kamar dan lingkungan sekitar homestay.
+        </p>
+      </div>
+
+      <div class="masonry-grid">
+        <!-- GANTI SEMUA FOTO GALERI DI BAWAH INI DENGAN FOTO ASLI HOMESTAY -->
+        <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto Kamar Tidur Privat">
+          <img
+            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80"
+            alt="Kamar tidur privat bersih dan nyaman di Tongkonan Homestay (ganti dengan foto asli)"
+            loading="lazy"
+          />
+          <figcaption class="gallery-caption">Kamar Tidur Privat & Bersih</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto Teras dan Halaman">
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80"
+            alt="Suasana luar bangunan dan halaman parkir yang tenang (ganti dengan foto asli)"
+            loading="lazy"
+          />
+          <figcaption class="gallery-caption">Lingkungan Tenang di Golo Koe</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto Kamar Mandi Bersih">
+          <img
+            src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=80"
+            alt="Kamar mandi dalam yang bersih dan terawat (ganti dengan foto asli)"
+            loading="lazy"
+          />
+          <figcaption class="gallery-caption">Kamar Mandi Privat Terawat</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto Kamar Twin Bed">
+          <img
+            src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=700&q=80"
+            alt="Kamar tipe twin bed untuk dua tamu (ganti dengan foto asli)"
+            loading="lazy"
+          />
+          <figcaption class="gallery-caption">Kamar Deluxe Twin Bed</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto Panorama Labuan Bajo">
+          <img
+            src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=700&q=80"
+            alt="Keindahan laut Labuan Bajo dekat dengan lokasi homestay (ganti dengan foto asli)"
+            loading="lazy"
+          />
+          <figcaption class="gallery-caption">Akses Mudah ke Pesisir Labuan Bajo</figcaption>
+        </figure>
+
+        <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto Sudut Istirahat">
+          <img
+            src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=700&q=80"
+            alt="Pencahayaan hangat di dalam kamar Tongkonan Homestay (ganti dengan foto asli)"
+            loading="lazy"
+          />
+          <figcaption class="gallery-caption">Suasana Istirahat yang Hangat</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Foto Galeri">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup Pratinjau Foto">&times;</button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <p class="lightbox-text" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       8. TESTIMONI TAMU
+       ======================================================================== -->
+  <section class="section" id="testimoni">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="testi_eyebrow">Kata Mereka</span>
+        <h2 class="section-title" data-i18n="testi_title">Pengalaman Tamu yang Pernah Menginap</h2>
+        <p class="section-subtitle" data-i18n="testi_subtitle">
+          Kepercayaan dan kenyamanan tamu menjadi prioritas utama kami setiap hari.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="review-card reveal">
+          <div>
+            <div class="stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <p class="review-text">
+              "Kamarnya sangat bersih, AC dingin, dan suasananya tenang sekali untuk istirahat setelah sailing Komodo. Pengelolanya ramah dan sangat membantu waktu kami butuh sewa motor dan antar ke bandara."
+            </p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">AR</div>
+            <div>
+              <div class="reviewer-name">Andini Rahmawati</div>
+              <div class="reviewer-origin">Jakarta, Indonesia</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div>
+            <div class="stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <p class="review-text">
+              "Senang sekali dapat homestay dengan harga terjangkau tapi kamarnya full privat, bukan dorm. Lokasinya di Golo Koe aman, parkirannya luas, dan cari makan di sekitar sini juga gampang tinggal jalan kaki."
+            </p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">BS</div>
+            <div>
+              <div class="reviewer-name">Budi Santoso & Keluarga</div>
+              <div class="reviewer-origin">Surabaya, Indonesia</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div>
+            <div class="stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <p class="review-text">
+              "Clean private rooms, peaceful neighborhood away from noisy traffic, and super helpful host! Airport pickup was right on time. Great value for money in Labuan Bajo."
+            </p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">LM</div>
+            <div>
+              <div class="reviewer-name">Lucas Meyer</div>
+              <div class="reviewer-origin">Berlin, Jerman</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. LOKASI & GOOGLE MAPS
+       ======================================================================== -->
+  <section class="section section-sand" id="lokasi">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="loc_eyebrow">Lokasi Strategis</span>
+        <h2 class="section-title" data-i18n="loc_title">Mudah Dijangkau dari Bandara & Pusat Kota</h2>
+        <p class="section-subtitle" data-i18n="loc_subtitle">
+          Berada di kawasan Golo Koe yang aman dan tenang, dekat dengan berbagai fasilitas penting di Labuan Bajo.
+        </p>
+      </div>
+
+      <div class="location-grid reveal">
+        <div class="map-frame">
+          <!-- Embed Google Maps mengarah ke kawasan Golokoe, Labuan Bajo -->
+          <iframe
+            title="Peta Lokasi Tongkonan Homestay Labuan Bajo"
+            src="https://www.google.com/maps?q=Tongkonan+Homestay+Labuan+Bajo+Golokoe&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <div class="location-card">
+          <div>
+            <div class="address-box">
+              <h3>Tongkonan Homestay Labuan Bajo</h3>
+              <p>Golokoe, Labuan Bajo, Kec. Komodo, Kabupaten Manggarai Barat, Nusa Tenggara Timur 86763</p>
+            </div>
+
+            <ul class="distance-list">
+              <li class="distance-item">
+                <span>✈️ Bandar Udara Internasional Komodo</span>
+                <span class="distance-badge">± 7 menit</span>
+              </li>
+              <li class="distance-item">
+                <span>🍽️ Tempat Makan & Warung Kuliner</span>
+                <span class="distance-badge">Jalan kaki</span>
+              </li>
+              <li class="distance-item">
+                <span>🏥 Rumah Sakit Terdekat (RSUD Komodo / Siloam)</span>
+                <span class="distance-badge">± 5–8 menit</span>
+              </li>
+              <li class="distance-item">
+                <span>⛵ Pelabuhan Wisata & Pusat Kota Bajo</span>
+                <span class="distance-badge">± 10 menit</span>
+              </li>
+            </ul>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Tongkonan+Homestay+Labuan+Bajo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-primary"
+            style="width: 100%;"
+          >
+            Buka Rute di Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       10. KEBIJAKAN & FAQ (ACCORDION)
+       ======================================================================== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Informasi Menginap</span>
+        <h2 class="section-title">Kebijakan Homestay & Pertanyaan Umum</h2>
+        <p class="section-subtitle">
+          Hal-hal penting yang perlu Anda ketahui sebelum melakukan reservasi di Tongkonan Homestay.
+        </p>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Jam berapa waktu Check-in dan Check-out?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Waktu <strong>Check-in</strong> dimulai pukul <strong>14.00 WITA</strong> dan <strong>Check-out</strong> maksimal pukul <strong>12.00 WITA</strong>. Jika Anda tiba lebih awal di Labuan Bajo, silakan hubungi kami terlebih dahulu untuk penitipan bagasi atau ketersediaan <em>early check-in</em>.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Bagaimana kebijakan pembatalan atau perubahan jadwal menginap?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Perubahan tanggal (<em>reschedule</em>) atau pembatalan gratis dapat dilakukan maksimal <strong>H-3 (72 jam)</strong> sebelum tanggal check-in dengan mengonfirmasi langsung melalui WhatsApp resmi kami.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Apakah anak-anak diperbolehkan menginap?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Tentu, kami sangat ramah untuk tamu keluarga. Anak berusia di bawah 5 tahun dapat menginap gratis menggunakan tempat tidur yang tersedia bersama orang tua. Untuk kebutuhan tempat tidur tambahan, silakan pilih tipe <em>Family Private Room</em>.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Apakah hewan peliharaan diperbolehkan masuk ke area homestay?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Demi menjaga kenyamanan, kebersihan, serta ketenangan seluruh tamu yang menginap, hewan peliharaan (<em>pets</em>) tidak diperbolehkan di dalam kamar maupun area homestay.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Metode pembayaran apa saja yang diterima?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Kami menerima pembayaran melalui <strong>Transfer Bank (BCA / BRI / Mandiri)</strong>, <strong>QRIS</strong>, serta pembayaran <strong>Tunai (Rupiah)</strong> saat kedatangan di resepsionis.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       11. KONTAK & CTA AKHIR
+       ======================================================================== -->
+  <section class="section" id="kontak" style="padding-top: 20px;">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <span class="section-eyebrow" style="color: var(--color-accent-light);">Reservasi Langsung Lebih Hemat</span>
+          <h2 class="cta-title">Siap Menjelajahi Keindahan Labuan Bajo?</h2>
+          <p class="cta-desc">
+            Pesan kamar privat Anda langsung melalui WhatsApp tanpa potongan biaya aplikasi. Tim kami siap membantu kebutuhan penjemputan bandara maupun sewa motor selama Anda menginap.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a
+              id="ctaWaLink"
+              href="https://wa.me/628111189000?text=Halo%20Tongkonan%20Homestay%20Labuan%20Bajo%2C%20saya%20ingin%20bertanya%20ketersediaan%20kamar."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-accent"
+            >
+              Chat WhatsApp Sekarang
+            </a>
+            <a id="ctaTelLink" href="tel:+628111189000" class="btn btn-outline-light">
+              Telepon Resepsionis
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-details-card">
+          <div class="contact-row">
+            <div>
+              <strong>Telepon & WhatsApp</strong>
+              <span id="displayPhone">0811-1189-000 (+62 811-1189-000)</span>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div>
+              <strong>Email Reservasi</strong>
+              <!-- GANTI DENGAN EMAIL RESMI HOMESTAY -->
+              <span id="displayEmail">reservasi@tongkonanhomestaybajo.com</span>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div>
+              <strong>Jam Operasional Layanan</strong>
+              <span id="displayHours">Setiap Hari: 07.00 – 22.00 WITA (Check-in malam harap konfirmasi)</span>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div>
+              <strong>Email Reservasi</strong>
+              <!-- GANTI DENGAN EMAIL RESMI HOMESTAY -->
+              <span>reservasi@tongkonanhomestaybajo.com</span>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div>
+              <strong>Jam Operasional Layanan</strong>
+              <span>Setiap Hari: 07.00 – 22.00 WITA (Check-in malam harap konfirmasi)</span>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div>
+              <strong>Sosial Media</strong>
+              <div class="social-links">
+                <!-- GANTI LINK SOSIAL MEDIA RESMI -->
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn">Instagram</a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn">Facebook</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       12. FOOTER
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Tongkonan Homestay Labuan Bajo</div>
+          <p style="max-width: 340px; margin-bottom: 12px;">
+            Penginapan kamar privat yang bersih, tenang, dan ramah di kawasan Golo Koe, Labuan Bajo, Nusa Tenggara Timur.
+          </p>
+          <p style="font-size: 0.85rem;">Golokoe, Kec. Komodo, Kab. Manggarai Barat, NTT 86763</p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Menu Cepat</div>
+          <ul class="footer-links">
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#kamar">Pilihan Kamar Privat</a></li>
+            <li><a href="#fasilitas">Fasilitas & Sewa Motor</a></li>
+            <li><a href="#galeri">Galeri Foto</a></li>
+            <li><a href="#lokasi">Peta Lokasi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Bantuan & Kebijakan</div>
+          <ul class="footer-links">
+            <li><a href="#cek-ketersediaan">Cek Ketersediaan Kamar</a></li>
+            <li><a href="#faq">Jam Check-in & Check-out</a></li>
+            <li><a href="#faq">Kebijakan Pembatalan</a></li>
+            <li><a href="#kontak">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear"></span> Tongkonan Homestay Labuan Bajo. Hak Cipta Dilindungi.</span>
+        <span>
+          Golo Koe, Labuan Bajo — Flores, Indonesia &bull;
+          <button type="button" id="openAdminLoginBtn" style="color: var(--color-accent-light); text-decoration: underline; font-size: 0.82rem; margin-left: 4px;">
+            Login Admin
+          </button>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL LOGIN ADMIN & DASHBOARD PENGELOLA HOMESTAY
+       ======================================================================== -->
+  <!-- 1. Modal Form Login Admin -->
+  <div class="admin-modal-overlay" id="adminLoginModal" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <div class="admin-login-box">
+      <button type="button" class="admin-close-btn" id="closeAdminLoginBtn" aria-label="Tutup Login Admin">&times;</button>
+      <div style="text-align: center; margin-bottom: 22px;">
+        <span class="section-eyebrow" style="margin-bottom: 4px;">Area Pengelola</span>
+        <h2 id="adminLoginTitle" style="font-family: var(--font-heading); color: var(--color-primary); font-size: 1.6rem;">Login Admin Homestay</h2>
+        <p style="font-size: 0.86rem; color: var(--color-text-muted); margin-top: 6px;">
+          Masuk untuk mengubah harga kamar, foto properti, dan nomor WhatsApp reservasi.
+        </p>
+      </div>
+
+      <div id="adminLoginAlert" class="admin-toast"></div>
+
+      <form id="adminLoginForm" style="display: flex; flex-direction: column; gap: 14px;">
+        <div class="form-group">
+          <label for="adminUsername" class="form-label">Username Admin</label>
+          <input type="text" id="adminUsername" class="form-control" placeholder="Masukkan username" required autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label for="adminPassword" class="form-label">Kata Sandi (PIN / Password)</label>
+          <input type="password" id="adminPassword" class="form-control" placeholder="Masukkan kata sandi" required autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px;">Masuk ke Dashboard</button>
+      </form>
+
+      <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--color-border); font-size: 0.78rem; color: var(--color-text-muted); text-align: center;">
+        Akses Default Demo: Username <strong>admin</strong> &bull; Sandi <strong>tongkonan2026</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Modal Dashboard Admin -->
+  <div class="admin-modal-overlay" id="adminDashboardModal" role="dialog" aria-modal="true" aria-labelledby="adminDashTitle">
+    <div class="admin-dashboard-box">
+      <div class="admin-header">
+        <div>
+          <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-accent-light);">Panel Pengelola Website</span>
+          <h2 id="adminDashTitle" style="font-family: var(--font-heading); font-size: 1.45rem;">Dashboard Tongkonan Homestay</h2>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center;">
+          <button type="button" id="adminLogoutBtn" class="btn btn-outline-light" style="padding: 8px 16px; min-height: 38px; font-size: 0.85rem;">Keluar (Logout)</button>
+          <button type="button" id="closeAdminDashBtn" class="admin-close-btn" style="position: static;" aria-label="Tutup Dashboard">&times;</button>
+        </div>
+      </div>
+
+      <div class="admin-body">
+        <div id="adminDashAlert" class="admin-toast"></div>
+
+        <!-- Pengaturan Umum & Kontak -->
+        <div class="admin-card">
+          <h3>1. Kontak Reservasi & Foto Utama (Hero)</h3>
+          <div class="admin-grid-2">
+            <div class="form-group">
+              <label for="editWaNumber" class="form-label">Nomor WhatsApp (Format 628xxx)</label>
+              <input type="text" id="editWaNumber" class="form-control" placeholder="628111189000" />
+            </div>
+            <div class="form-group">
+              <label for="editPhoneDisplay" class="form-label">Teks Nomor Telepon Tampil</label>
+              <input type="text" id="editPhoneDisplay" class="form-control" placeholder="0811-1189-000 (+62 811-1189-000)" />
+            </div>
+            <div class="form-group">
+              <label for="editEmail" class="form-label">Email Reservasi</label>
+              <input type="email" id="editEmail" class="form-control" placeholder="reservasi@tongkonanhomestaybajo.com" />
+            </div>
+            <div class="form-group">
+              <label for="editHours" class="form-label">Jam Operasional Resepsionis</label>
+              <input type="text" id="editHours" class="form-control" placeholder="Setiap Hari: 07.00 – 22.00 WITA" />
+            </div>
+          </div>
+          <div class="form-group" style="margin-top: 14px;">
+            <label for="editHeroImg" class="form-label">Link URL Foto Utama (Hero Banner)</label>
+            <input type="url" id="editHeroImg" class="form-control" placeholder="https://..." />
+          </div>
+        </div>
+
+        <!-- Pengaturan Tipe & Harga Kamar -->
+        <div class="admin-card">
+          <h3>2. Pengaturan Tipe Kamar, Tarif & Foto Kamar</h3>
+          <div id="adminRoomsEditor"></div>
+        </div>
+
+        <!-- Ganti Password Admin -->
+        <div class="admin-card">
+          <h3>3. Keamanan Akun Admin</h3>
+          <div class="admin-grid-2">
+            <div class="form-group">
+              <label for="editAdminPass" class="form-label">Kata Sandi Admin Baru (Opsional)</label>
+              <input type="password" id="editAdminPass" class="form-control" placeholder="Kosongkan jika tidak ingin mengganti" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="admin-footer-bar">
+        <button type="button" id="cancelAdminDashBtn" class="btn btn-outline-primary" style="padding: 10px 20px;">Batal</button>
+        <button type="button" id="saveAdminChangesBtn" class="btn btn-primary" style="padding: 10px 24px;">Simpan & Terapkan ke Website</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tombol WhatsApp Melayang (Pojok Kanan Bawah) -->
+  <a
+    id="floatingWaLink"
+    href="https://wa.me/628111189000?text=Halo%20Tongkonan%20Homestay%20Labuan%20Bajo%2C%20saya%20ingin%20menanyakan%20ketersediaan%20kamar."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Hubungi Tongkonan Homestay via WhatsApp"
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span>WhatsApp Kami</span>
+  </a>
+
+  <!-- ========================================================================
+       JAVASCRIPT INTERAKTIVITAS & CLOUD STORAGE (FIRESTORE)
+       ======================================================================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      // Data Default Website (Akan ditimpa otomatis jika ada data tersimpan di Cloud)
+      let siteData = {
+        waNumber: '628111189000',
+        phoneDisplay: '0811-1189-000 (+62 811-1189-000)',
+        email: 'reservasi@tongkonanhomestaybajo.com',
+        hours: 'Setiap Hari: 07.00 – 22.00 WITA (Check-in malam harap konfirmasi)',
+        heroImg: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80',
+        adminUser: 'admin',
+        adminPass: 'tongkonan2026',
+        rooms: [
+          {
+            tag: 'Favorit Solo & Pasangan',
+            name: 'Standard Private Queen',
+            size: '16 m²',
+            capacity: 'Maks. 2 Tamu',
+            price: 'Rp 280.000',
+            img: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80'
+          },
+          {
+            tag: 'Cocok untuk Sahabat',
+            name: 'Deluxe Private Twin',
+            size: '18 m²',
+            capacity: 'Maks. 2 Tamu',
+            price: 'Rp 320.000',
+            img: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=80'
+          },
+          {
+            tag: 'Pilihan Keluarga',
+            name: 'Family Private Room',
+            size: '24 m²',
+            capacity: '3–4 Tamu',
+            price: 'Rp 450.000',
+            img: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80'
+          }
+        ]
+      };
+
+      const HOTEL_NAME = 'Tongkonan Homestay Labuan Bajo';
+
+      // Inisialisasi Firebase / Firestore untuk penyimpanan permanen pengaturan Admin
+      let db = null;
+      let currentUser = null;
+      const appId = typeof __app_id !== 'undefined' ? __app_id : 'tongkonan-homestay-bajo';
+
+      async function initCloudStorage() {
+        try {
+          if (typeof __firebase_config !== 'undefined') {
+            const firebaseConfig = JSON.parse(__firebase_config);
+            const app = initializeApp(firebaseConfig);
+            const auth = getAuth(app);
+            db = getFirestore(app);
+
+            if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+              const cred = await signInWithCustomToken(auth, __initial_auth_token);
+              currentUser = cred.user;
+            } else {
+              const cred = await signInAnonymously(auth);
+              currentUser = cred.user;
+            }
+
+            // Muat pengaturan website yang sudah disimpan admin sebelumnya
+            if (currentUser && db) {
+              const configDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'site_settings', 'main');
+              const snap = await getDoc(configDocRef);
+              if (snap.exists()) {
+                const saved = snap.data();
+                siteData = { ...siteData, ...saved };
+                applySiteDataToUI();
+              }
+            }
+          }
+        } catch (err) {
+          console.warn('Mode penyimpanan lokal sesi aktif:', err);
+        }
+      }
+
+      // Terapkan data siteData ke elemen HTML halaman publik
+      function applySiteDataToUI() {
+        const heroBg = document.getElementById('heroBgImg');
+        if (heroBg && siteData.heroImg) heroBg.src = siteData.heroImg;
+
+        const dispPhone = document.getElementById('displayPhone');
+        if (dispPhone) dispPhone.textContent = siteData.phoneDisplay;
+
+        const dispEmail = document.getElementById('displayEmail');
+        if (dispEmail) dispEmail.textContent = siteData.email;
+
+        const dispHours = document.getElementById('displayHours');
+        if (dispHours) dispHours.textContent = siteData.hours;
+
+        const waMsgDefault = encodeURIComponent(`Halo ${HOTEL_NAME}, saya ingin bertanya ketersediaan kamar.`);
+        const ctaWa = document.getElementById('ctaWaLink');
+        if (ctaWa) ctaWa.href = `https://wa.me/${siteData.waNumber}?text=${waMsgDefault}`;
+
+        const floatWa = document.getElementById('floatingWaLink');
+        if (floatWa) floatWa.href = `https://wa.me/${siteData.waNumber}?text=${waMsgDefault}`;
+
+        const ctaTel = document.getElementById('ctaTelLink');
+        if (ctaTel) ctaTel.href = `tel:+${siteData.waNumber}`;
+
+        siteData.rooms.forEach((room, idx) => {
+          const tagEl = document.getElementById(`roomTag${idx}`);
+          const imgEl = document.getElementById(`roomImg${idx}`);
+          const nameEl = document.getElementById(`roomName${idx}`);
+          const sizeEl = document.getElementById(`roomSize${idx}`);
+          const capEl = document.getElementById(`roomCap${idx}`);
+          const priceEl = document.getElementById(`roomPrice${idx}`);
+          const btnEl = document.getElementById(`roomBtn${idx}`);
+
+          if (tagEl) tagEl.textContent = room.tag;
+          if (imgEl && room.img) imgEl.src = room.img;
+          if (nameEl) nameEl.textContent = room.name;
+          if (sizeEl) sizeEl.textContent = room.size;
+          if (capEl) capEl.textContent = room.capacity;
+          if (priceEl) priceEl.textContent = room.price;
+          if (btnEl) btnEl.setAttribute('data-room', `${room.name} (mulai ${room.price}/malam)`);
+        });
+      }
+
+      // Jalankan pemuatan data dari Cloud saat halaman dibuka
+      await initCloudStorage();
+
+      // Set tahun otomatis di footer
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      /* ----------------------------------------------------------------------
+         1. NAVBAR SCROLL & HAMBURGER MENU MOBILE
+         ---------------------------------------------------------------------- */
+      const navbar = document.getElementById('navbar');
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+
+      hamburgerBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        hamburgerBtn.setAttribute('aria-expanded', isOpen);
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         2. FORM CEK KETERSEDIAAN & VALIDASI TANGGAL -> WHATSAPP
+         ---------------------------------------------------------------------- */
+      const checkinInput = document.getElementById('checkin');
+      const checkoutInput = document.getElementById('checkout');
+      const guestsSelect = document.getElementById('guests');
+      const availabilityForm = document.getElementById('availabilityForm');
+      const formError = document.getElementById('formError');
+
+      // Set default tanggal check-in (besok) & check-out (lusa)
+      const today = new Date();
+      const tomorrow = new Date(today);
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const dayAfter = new Date(today);
+      dayAfter.setDate(dayAfter.getDate() + 2);
+
+      const formatDateISO = (date) => date.toISOString().split('T')[0];
+      checkinInput.min = formatDateISO(today);
+      checkinInput.value = formatDateISO(tomorrow);
+      checkoutInput.min = formatDateISO(tomorrow);
+      checkoutInput.value = formatDateISO(dayAfter);
+
+      // Update batas minimum check-out saat check-in berubah
+      checkinInput.addEventListener('change', () => {
+        if (checkinInput.value) {
+          const nextDay = new Date(checkinInput.value);
+          nextDay.setDate(nextDay.getDate() + 1);
+          checkoutInput.min = formatDateISO(nextDay);
+          if (checkoutInput.value <= checkinInput.value) {
+            checkoutInput.value = formatDateISO(nextDay);
+          }
+        }
+      });
+
+      function formatTanggalIndo(dateStr) {
+        const options = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+        return new Date(dateStr).toLocaleDateString('id-ID', options);
+      }
+
+      availabilityForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formError.classList.remove('active');
+
+        const checkinVal = checkinInput.value;
+        const checkoutVal = checkoutInput.value;
+        const guestsVal = guestsSelect.value;
+
+        if (!checkinVal || !checkoutVal) {
+          formError.textContent = 'Mohon pilih tanggal check-in dan check-out terlebih dahulu.';
+          formError.classList.add('active');
+          return;
+        }
+
+        if (new Date(checkoutVal) <= new Date(checkinVal)) {
+          formError.textContent = 'Tanggal check-out harus setelah tanggal check-in (minimal menginap 1 malam).';
+          formError.classList.add('active');
+          return;
+        }
+
+        const pesanWA = `Halo ${HOTEL_NAME}, saya ingin cek ketersediaan kamar:\n` +
+          `• Check-in: ${formatTanggalIndo(checkinVal)}\n` +
+          `• Check-out: ${formatTanggalIndo(checkoutVal)}\n` +
+          `• Jumlah Tamu: ${guestsVal}\n\n` +
+          `Mohon info ketersediaan dan total biayanya. Terima kasih!`;
+
+        const waUrl = `https://wa.me/${siteData.waNumber}?text=${encodeURIComponent(pesanWA)}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+
+      /* ----------------------------------------------------------------------
+         3. TOMBOL PESAN PADA KARTU TIPE KAMAR
+         ---------------------------------------------------------------------- */
+      const bookRoomBtns = document.querySelectorAll('.book-room-btn');
+      bookRoomBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const roomName = btn.getAttribute('data-room');
+          const checkinVal = checkinInput.value ? formatTanggalIndo(checkinInput.value) : '(belum ditentukan)';
+          const checkoutVal = checkoutInput.value ? formatTanggalIndo(checkoutInput.value) : '(belum ditentukan)';
+
+          const pesanKamar = `Halo ${HOTEL_NAME}, saya tertarik memesan kamar:\n` +
+            `• Tipe Kamar: ${roomName}\n` +
+            `• Rencana Check-in: ${checkinVal}\n` +
+            `• Rencana Check-out: ${checkoutVal}\n\n` +
+            `Apakah kamar tersebut masih tersedia?`;
+
+          const waUrl = `https://wa.me/${siteData.waNumber}?text=${encodeURIComponent(pesanKamar)}`;
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         4. LIGHTBOX GALERI FOTO
+         ---------------------------------------------------------------------- */
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxClose = document.getElementById('lightboxClose');
+
+      function openLightbox(item) {
+        const img = item.querySelector('img');
+        const caption = item.querySelector('.gallery-caption');
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = caption ? caption.textContent : img.alt;
+        lightbox.classList.add('open');
+        lightboxClose.focus();
+      }
+
+      galleryItems.forEach(item => {
+        item.addEventListener('click', () => openLightbox(item));
+        item.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(item);
+          }
+        });
+      });
+
+      lightboxClose.addEventListener('click', () => lightbox.classList.remove('open'));
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) lightbox.classList.remove('open');
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox.classList.contains('open')) {
+          lightbox.classList.remove('open');
+        }
+      });
+
+      /* ----------------------------------------------------------------------
+         5. ACCORDION KEBIJAKAN & FAQ
+         ---------------------------------------------------------------------- */
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const questionBtn = item.querySelector('.faq-question');
+        const answerPanel = item.querySelector('.faq-answer');
+
+        questionBtn.addEventListener('click', () => {
+          const isActive = item.classList.contains('active');
+
+          // Tutup item lain agar rapi
+          faqItems.forEach(other => {
+            other.classList.remove('active');
+            other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            other.querySelector('.faq-answer').style.maxHeight = null;
+          });
+
+          if (!isActive) {
+            item.classList.add('active');
+            questionBtn.setAttribute('aria-expanded', 'true');
+            answerPanel.style.maxHeight = answerPanel.scrollHeight + 'px';
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         6. ANIMASI FADE-IN SAAT SCROLL (INTERSECTION OBSERVER)
+         ---------------------------------------------------------------------- */
+      const revealElements = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      /* ----------------------------------------------------------------------
+         7. STRUKTUR BILINGUAL (ID / EN READY)
+         ---------------------------------------------------------------------- */
+      const translations = {
+        id: {
+          nav_rooms: 'Kamar',
+          nav_facilities: 'Fasilitas',
+          nav_gallery: 'Galeri',
+          nav_location: 'Lokasi',
+          nav_contact: 'Kontak',
+          nav_book: 'Pesan Sekarang',
+          hero_badge: 'Golo Koe, Labuan Bajo — Nusa Tenggara Timur',
+          hero_title: 'Istirahat Hangat & Nyaman di Gerbang Komodo',
+          hero_subtitle: 'Nikmati ketenangan 100% kamar privat ber-AC yang bersih dan ramah di kantong, hanya beberapa menit dari Bandara Internasional Komodo dan pusat kuliner Labuan Bajo.',
+          hero_cta_book: 'Pesan Sekarang',
+          hero_cta_rooms: 'Lihat Kamar',
+          form_checkin: 'Tanggal Check-in',
+          form_checkout: 'Tanggal Check-out',
+          form_guests: 'Jumlah Tamu',
+          form_submit: 'Cek Ketersediaan',
+          about_eyebrow: 'Tentang Kami',
+          about_title: 'Kenyamanan Rumah Sendiri di Tengah Suasana Tenang Golo Koe',
+          rooms_eyebrow: 'Pilihan Akomodasi',
+          rooms_title: 'Kamar Privat yang Bersih & Menenangkan',
+          fac_eyebrow: 'Fasilitas & Layanan',
+          fac_title: 'Kemudahan untuk Setiap Langkah Perjalanan Anda',
+          gal_eyebrow: 'Galeri Properti',
+          gal_title: 'Sekilas Suasana di Tongkonan Homestay',
+          testi_eyebrow: 'Kata Mereka',
+          testi_title: 'Pengalaman Tamu yang Pernah Menginap',
+          loc_eyebrow: 'Lokasi Strategis',
+          loc_title: 'Mudah Dijangkau dari Bandara & Pusat Kota'
+        },
+        en: {
+          nav_rooms: 'Rooms',
+          nav_facilities: 'Facilities',
+          nav_gallery: 'Gallery',
+          nav_location: 'Location',
+          nav_contact: 'Contact',
+          nav_book: 'Book Now',
+          hero_badge: 'Golo Koe, Labuan Bajo — East Nusa Tenggara',
+          hero_title: 'Warm & Peaceful Stay at the Gateway to Komodo',
+          hero_subtitle: 'Enjoy 100% private, clean, air-conditioned rooms at friendly rates—just minutes from Komodo International Airport and local dining spots.',
+          hero_cta_book: 'Book Now',
+          hero_cta_rooms: 'Explore Rooms',
+          form_checkin: 'Check-in Date',
+          form_checkout: 'Check-out Date',
+          form_guests: 'Guests',
+          form_submit: 'Check Availability',
+          about_eyebrow: 'About Us',
+          about_title: 'Feels Like Home in the Peaceful Neighborhood of Golo Koe',
+          rooms_eyebrow: 'Accommodation',
+          rooms_title: 'Clean & Relaxing Private Rooms',
+          fac_eyebrow: 'Facilities & Services',
+          fac_title: 'Thoughtful Comfort for Your Flores Journey',
+          gal_eyebrow: 'Property Gallery',
+          gal_title: 'A Glimpse Inside Tongkonan Homestay',
+          testi_eyebrow: 'Guest Reviews',
+          testi_title: 'Stories from Our Past Guests',
+          loc_eyebrow: 'Prime Location',
+          loc_title: 'Easy Access to Airport & Town Center'
+        }
+      };
+
+      let currentLang = 'id';
+      const langToggle = document.getElementById('langToggle');
+      langToggle.addEventListener('click', () => {
+        currentLang = currentLang === 'id' ? 'en' : 'id';
+        document.documentElement.lang = currentLang;
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (translations[currentLang][key]) {
+            el.textContent = translations[currentLang][key];
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         8. SISTEM LOGIN ADMIN & DASHBOARD PENGELOLA
+         ---------------------------------------------------------------------- */
+      const openAdminLoginBtn = document.getElementById('openAdminLoginBtn');
+      const adminLoginModal = document.getElementById('adminLoginModal');
+      const closeAdminLoginBtn = document.getElementById('closeAdminLoginBtn');
+      const adminLoginForm = document.getElementById('adminLoginForm');
+      const adminLoginAlert = document.getElementById('adminLoginAlert');
+
+      const adminDashboardModal = document.getElementById('adminDashboardModal');
+      const closeAdminDashBtn = document.getElementById('closeAdminDashBtn');
+      const cancelAdminDashBtn = document.getElementById('cancelAdminDashBtn');
+      const adminLogoutBtn = document.getElementById('adminLogoutBtn');
+      const saveAdminChangesBtn = document.getElementById('saveAdminChangesBtn');
+      const adminDashAlert = document.getElementById('adminDashAlert');
+
+      let isAdminLoggedIn = false;
+
+      // Pintasan keyboard rahasia: Ctrl + Shift + A untuk membuka login admin kapan saja
+      document.addEventListener('keydown', (e) => {
+        if (e.ctrlKey && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
+          e.preventDefault();
+          openAdminArea();
+        }
+      });
+
+      function openAdminArea() {
+        if (isAdminLoggedIn) {
+          populateDashboardForm();
+          adminDashboardModal.classList.add('open');
+        } else {
+          adminLoginAlert.className = 'admin-toast';
+          adminLoginForm.reset();
+          adminLoginModal.classList.add('open');
+          document.getElementById('adminUsername').focus();
+        }
+      }
+
+      openAdminLoginBtn.addEventListener('click', openAdminArea);
+      closeAdminLoginBtn.addEventListener('click', () => adminLoginModal.classList.remove('open'));
+      closeAdminDashBtn.addEventListener('click', () => adminDashboardModal.classList.remove('open'));
+      cancelAdminDashBtn.addEventListener('click', () => adminDashboardModal.classList.remove('open'));
+
+      adminLogoutBtn.addEventListener('click', () => {
+        isAdminLoggedIn = false;
+        adminDashboardModal.classList.remove('open');
+      });
+
+      adminLoginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const inputUser = document.getElementById('adminUsername').value.trim();
+        const inputPass = document.getElementById('adminPassword').value.trim();
+
+        if (inputUser === siteData.adminUser && inputPass === siteData.adminPass) {
+          isAdminLoggedIn = true;
+          adminLoginModal.classList.remove('open');
+          populateDashboardForm();
+          adminDashboardModal.classList.add('open');
+        } else {
+          adminLoginAlert.textContent = 'Username atau kata sandi salah. Silakan coba lagi.';
+          adminLoginAlert.className = 'admin-toast error';
+        }
+      });
+
+      function populateDashboardForm() {
+        adminDashAlert.className = 'admin-toast';
+        document.getElementById('editWaNumber').value = siteData.waNumber;
+        document.getElementById('editPhoneDisplay').value = siteData.phoneDisplay;
+        document.getElementById('editEmail').value = siteData.email;
+        document.getElementById('editHours').value = siteData.hours;
+        document.getElementById('editHeroImg').value = siteData.heroImg;
+        document.getElementById('editAdminPass').value = '';
+
+        const roomsEditor = document.getElementById('adminRoomsEditor');
+        roomsEditor.innerHTML = '';
+
+        siteData.rooms.forEach((room, idx) => {
+          const itemDiv = document.createElement('div');
+          itemDiv.className = 'admin-room-item';
+          itemDiv.innerHTML = `
+            <strong style="display:block; color:var(--color-primary); margin-bottom:10px;">Kamar #${idx + 1}: ${room.name}</strong>
+            <div class="admin-grid-2">
+              <div class="form-group">
+                <label class="form-label">Nama Tipe Kamar</label>
+                <input type="text" id="editRoomName${idx}" class="form-control" value="${room.name}" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Harga Per Malam</label>
+                <input type="text" id="editRoomPrice${idx}" class="form-control" value="${room.price}" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Label / Badge Kamar</label>
+                <input type="text" id="editRoomTag${idx}" class="form-control" value="${room.tag}" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Ukuran & Kapasitas</label>
+                <div style="display:flex; gap:8px;">
+                  <input type="text" id="editRoomSize${idx}" class="form-control" value="${room.size}" placeholder="16 m²" />
+                  <input type="text" id="editRoomCap${idx}" class="form-control" value="${room.capacity}" placeholder="Maks. 2 Tamu" />
+                </div>
+              </div>
+            </div>
+            <div class="form-group" style="margin-top:10px;">
+              <label class="form-label">Link URL Foto Kamar</label>
+              <input type="url" id="editRoomImg${idx}" class="form-control" value="${room.img}" />
+            </div>
+          `;
+          roomsEditor.appendChild(itemDiv);
+        });
+      }
+
+      saveAdminChangesBtn.addEventListener('click', async () => {
+        saveAdminChangesBtn.disabled = true;
+        saveAdminChangesBtn.textContent = 'Menyimpan...';
+
+        try {
+          siteData.waNumber = document.getElementById('editWaNumber').value.trim() || siteData.waNumber;
+          siteData.phoneDisplay = document.getElementById('editPhoneDisplay').value.trim() || siteData.phoneDisplay;
+          siteData.email = document.getElementById('editEmail').value.trim() || siteData.email;
+          siteData.hours = document.getElementById('editHours').value.trim() || siteData.hours;
+          siteData.heroImg = document.getElementById('editHeroImg').value.trim() || siteData.heroImg;
+
+          const newPass = document.getElementById('editAdminPass').value.trim();
+          if (newPass.length >= 4) {
+            siteData.adminPass = newPass;
+          }
+
+          siteData.rooms = siteData.rooms.map((room, idx) => ({
+            tag: document.getElementById(`editRoomTag${idx}`).value.trim() || room.tag,
+            name: document.getElementById(`editRoomName${idx}`).value.trim() || room.name,
+            size: document.getElementById(`editRoomSize${idx}`).value.trim() || room.size,
+            capacity: document.getElementById(`editRoomCap${idx}`).value.trim() || room.capacity,
+            price: document.getElementById(`editRoomPrice${idx}`).value.trim() || room.price,
+            img: document.getElementById(`editRoomImg${idx}`).value.trim() || room.img
+          }));
+
+          // Simpan ke Cloud Firestore jika tersedia
+          if (db && currentUser) {
+            const configDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'site_settings', 'main');
+            await setDoc(configDocRef, siteData);
+          }
+
+          applySiteDataToUI();
+          adminDashAlert.textContent = 'Perubahan berhasil disimpan dan langsung diterapkan ke website!';
+          adminDashAlert.className = 'admin-toast success';
+        } catch (err) {
+          console.error('Gagal menyimpan pengaturan:', err);
+          adminDashAlert.textContent = 'Terjadi kendala saat menyimpan ke server, namun perubahan diterapkan di tampilan saat ini.';
+          adminDashAlert.className = 'admin-toast error';
+          applySiteDataToUI();
+        } finally {
+          saveAdminChangesBtn.disabled = false;
+          saveAdminChangesBtn.textContent = 'Simpan & Terapkan ke Website';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
